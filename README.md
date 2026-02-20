@@ -17,7 +17,7 @@ This project implements a **personalized movie recommendation system** that pred
 
 - ✅ **Personalized Recommendations**: Each user receives unique recommendations based on their taste
 - ✅ **Scalable Architecture**: Medallion architecture (Bronze → Silver → Gold) for data processing
-
+- ✅ **Complete Pipeline Notebooks**: 3 Databricks notebooks for Bronze, Silver, and Gold layers
 - ✅ **Web Scraping**: Automated data collection from TMDB API for 5,900+ movies
 - ✅ **Interactive UI**: Clean Streamlit web application for exploring recommendations
 - ✅ **Automated Pipeline**: Databricks workflow orchestrating the entire ETL + ML process
@@ -41,6 +41,21 @@ This project implements a **personalized movie recommendation system** that pred
 - Databricks account (Free Edition)
 - TMDB API key (free)
 
+---
+## 🚀 Quick Start
+```bash
+# Clone repository
+git clone https://github.com/briguszmigusz/movie-recommending-system.git
+cd movie-recommending-system
+
+# Install dependencies
+pip install -r requirements.txt
+
+# Run Streamlit app
+streamlit run app.py
+```
+
+Open browser at `http://localhost:8501` to view recommendations!
 ---
 
 ## 📊 Data Pipeline
